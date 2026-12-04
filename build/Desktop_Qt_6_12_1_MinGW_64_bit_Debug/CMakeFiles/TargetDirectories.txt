@@ -1,0 +1,9 @@
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/TR1.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/install.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/TR1_autogen_timestamp_deps.dir
+C:/Users/mwael/OneDrive/Documents/TR1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/TR1_autogen.dir
